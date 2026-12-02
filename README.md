@@ -22,6 +22,9 @@ The guides below explain a small task using synthetic data. If you already have 
 | Query a small synthetic dataset and inspect the result | [A focused first database task](first-task.md) |
 | Find loaded values using highlights and match markers | [Find a value without losing the table context](find-loaded-values.md) |
 | Distinguish same-named tables in PostgreSQL schemas | [Find the right PostgreSQL table](postgresql-table-schemas.md) |
+| Compare two loaded query results in one SQL Editor session | [Compare query result snapshots](query-result-snapshots.md) |
+| Inspect a nested PostgreSQL JSONB field | [Inspect a nested JSONB field](postgresql-jsonb-field-inspection.md) |
+| Export PostgreSQL query results to CSV with headers | [Export query results to CSV](export-postgresql-query-results-to-csv.md) |
 
 ## Small details that help daily work
 
